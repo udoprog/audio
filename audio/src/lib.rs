@@ -115,8 +115,8 @@
 //! [audio-device]: https://docs.rs/audio-device
 //! [audio-generator]: https://docs.rs/audio-generator
 //! [audio]: https://docs.rs/audio
-//! [Buf]: https://docs.rs/audio-core/latest/audio_core/trait.Buf.html
-//! [BufMut]: https://docs.rs/audio-core/latest/audio_core/trait.BufMut.html
+//! [Buf]: crate::Buf
+//! [BufMut]: crate::BufMut
 //! [cpal]: https://github.com/RustAudio/cpal
 //! [dynamic!]: crate::dynamic!
 //! [Dynamic]: crate::buf::Dynamic
