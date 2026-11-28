@@ -24,5 +24,4 @@ assert!(g.sample() > 0.0);
 ```
 
 [audio ecosystem]: https://docs.rs/audio
-
-[Generator]: https://docs.rs/audio-generator/0.1.0-alpha.2/audio_generator/trait.Generator.html
+[Generator]: https://docs.rs/audio-generator/latest/audio_generator/trait.Generator.html
