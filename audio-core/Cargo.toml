@@ -17,4 +17,4 @@ default = ["std"]
 std = []
 
 [dev-dependencies]
-audio = { version = "0.2.2", path = "../audio" }
+audio = { version = "0.2.3", path = "../audio" }

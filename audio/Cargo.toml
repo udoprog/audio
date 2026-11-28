@@ -1,6 +1,6 @@
 [package]
 name = "audio"
-version = "0.2.2"
+version = "0.2.3"
 authors = ["John-John Tedro <udoprog@tedro.se>"]
 edition = "2024"
 rust-version = "1.85"
