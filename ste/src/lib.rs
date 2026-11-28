@@ -135,9 +135,9 @@
 //! guarantee uniqueness.
 //!
 //! [audio]: https://github.com/udoprog/audio
-//! [submit]: https://docs.rs/ste/*/ste/struct.Thread.html#method.submit
-//! [Tag]: https://docs.rs/ste/*/ste/struct.Tag.html
-//! [Thread]: https://docs.rs/ste/*/ste/struct.Thread.html
+//! [submit]: crate::Thread::submit
+//! [Tag]: crate::Tag
+//! [Thread]: crate::Thread
 
 const THREAD_NAME: &str = "ste-thread";
 

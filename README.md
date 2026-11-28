@@ -121,12 +121,11 @@ assert_eq! {
 [Buf]: https://docs.rs/audio-core/latest/audio_core/trait.Buf.html
 [BufMut]: https://docs.rs/audio-core/latest/audio_core/trait.BufMut.html
 [cpal]: https://github.com/RustAudio/cpal
-[Dynamic::resize]: https://docs.rs/audio/latest/audio/dynamic/struct.Dynamic.html#method.resize
-[dynamic!]: https://docs.rs/audio/latest/audio/macros/macro.dynamic.html
-[Dynamic]: https://docs.rs/audio/latest/audio/dynamic/struct.Dynamic.html
-[Interleaved]: https://docs.rs/audio/latest/audio/interleaved/struct.Interleaved.html
+[dynamic!]: https://docs.rs/audio/0.2.2/audio/macro.dynamic.html
+[Dynamic]: https://docs.rs/audio/0.2.2/audio/buf/dynamic/struct.Dynamic.html
+[Interleaved]: https://docs.rs/audio/0.2.2/audio/buf/interleaved/struct.Interleaved.html
 [minimp3-rs]: https://github.com/germangb/minimp3-rs
 [play-mp3]: https://github.com/udoprog/audio/tree/main/examples/src/bin/play-mp3.rs
 [rubato]: https://github.com/HEnquist/rubato
-[Sequential]: https://docs.rs/audio/latest/audio/sequential/struct.Sequential.html
-[wrap]: https://docs.rs/audio/latest/audio/wrap/index.html
+[Sequential]: https://docs.rs/audio/0.2.2/audio/buf/sequential/struct.Sequential.html
+[wrap]: https://docs.rs/audio/0.2.2/audio/wrap/index.html

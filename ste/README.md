@@ -127,6 +127,6 @@ ID per thread instead which can for example abort a program in case it can't
 guarantee uniqueness.
 
 [audio]: https://github.com/udoprog/audio
-[submit]: https://docs.rs/ste/*/ste/struct.Thread.html#method.submit
-[Tag]: https://docs.rs/ste/*/ste/struct.Tag.html
-[Thread]: https://docs.rs/ste/*/ste/struct.Thread.html
+[submit]: https://docs.rs/ste/0.1.0/ste/struct.Thread.html#method.submit
+[Tag]: https://docs.rs/ste/0.1.0/ste/struct.Tag.html
+[Thread]: https://docs.rs/ste/0.1.0/ste/struct.Thread.html

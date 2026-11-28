@@ -118,15 +118,14 @@
 //! [Buf]: https://docs.rs/audio-core/latest/audio_core/trait.Buf.html
 //! [BufMut]: https://docs.rs/audio-core/latest/audio_core/trait.BufMut.html
 //! [cpal]: https://github.com/RustAudio/cpal
-//! [Dynamic::resize]: https://docs.rs/audio/latest/audio/dynamic/struct.Dynamic.html#method.resize
-//! [dynamic!]: https://docs.rs/audio/latest/audio/macros/macro.dynamic.html
-//! [Dynamic]: https://docs.rs/audio/latest/audio/dynamic/struct.Dynamic.html
-//! [Interleaved]: https://docs.rs/audio/latest/audio/interleaved/struct.Interleaved.html
+//! [dynamic!]: crate::dynamic!
+//! [Dynamic]: crate::buf::Dynamic
+//! [Interleaved]: crate::buf::Interleaved
 //! [minimp3-rs]: https://github.com/germangb/minimp3-rs
 //! [play-mp3]: https://github.com/udoprog/audio/tree/main/examples/src/bin/play-mp3.rs
 //! [rubato]: https://github.com/HEnquist/rubato
-//! [Sequential]: https://docs.rs/audio/latest/audio/sequential/struct.Sequential.html
-//! [wrap]: https://docs.rs/audio/latest/audio/wrap/index.html
+//! [Sequential]: crate::buf::Sequential
+//! [wrap]: crate::wrap
 
 #![cfg_attr(not(feature = "std"), no_std)]
 #![deny(missing_docs, rustdoc::broken_intra_doc_links)]
