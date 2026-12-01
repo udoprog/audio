@@ -12,6 +12,10 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  RUSTFLAGS: -D warnings
+  RUSTDOCFLAGS: -D warnings
+
 jobs:
   msrv:
     runs-on: ubuntu-latest
@@ -69,7 +73,7 @@ jobs:
     - uses: dtolnay/rust-toolchain@stable
       with:
         components: clippy
-    - run: cargo clippy --all-targets -p audio -p audio-core -p audio-generator -p ste -- -D warnings
+    - run: cargo clippy --all-targets -p audio -p audio-core -p audio-generator -p ste
 
   rustfmt:
     runs-on: ubuntu-latest
