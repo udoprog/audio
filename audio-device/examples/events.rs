@@ -10,7 +10,8 @@ async fn main() -> anyhow::Result<()> {
 
     tokio::spawn(async move {
         tokio::time::sleep(std::time::Duration::from_secs(5)).await;
-        event2.set();
+        event2.set()?;
+        Ok(())
     });
 
     println!("waiting for event...");
